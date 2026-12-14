@@ -20,8 +20,8 @@ Most of my engineering time sits at the intersection of **AI systems and clinica
 ### Stack
 
 ```
-Languages     TypeScript · Dart · Java
-Backend       Node.js · NestJS · Express.js · Spring Boot
+Languages     TypeScript · Golang · Dart
+Backend       Node.js · NestJS · Express.js · Gin
 Frontend      React.js · Next.js
 Mobile        Flutter
 AI/ML         Mastra · LangChain · RAG · AI Agents · MCP · Llama.cpp · Evals
